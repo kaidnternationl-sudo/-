@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patriot Exchange - International Student Insurance</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="hamburger-menu" id="hamburgerMenu">
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                    <div class="bar"></div>
+                </div>
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1>Patriot Exchange</h1>
+                        <p>INTERNATIONAL STUDENT INSURANCE</p>
+                    </div>
+                </div>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Side Menu -->
+        <div class="side-menu" id="sideMenu">
+            <div class="menu-header">
+                <h2><i class="fas fa-bars"></i> Main Menu</h2>
+                <button class="close-menu" id="closeMenu">&times;</button>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li>
+                        <a href="#" class="nav-link">
+                            <span class="nav-text">Visa Type / Program</span>
+                            <i class="nav-arrow">></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link">
+                            <span class="nav-text">Insurance</span>
+                            <i class="nav-arrow">></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link">
+                            <span class="nav-text">Resource Center</span>
+                            <i class="nav-arrow">></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link">
+                            <span class="nav-text">Find Your School</span>
+                            <i class="nav-arrow">></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link">
+                            <span class="nav-text">Manage My Plan</span>
+                            <i class="nav-arrow">></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav-link">
+                            <span class="nav-text">Contact Us</span>
+                            <i class="nav-arrow">></i>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="language-selector-menu">
+                <select id="language-select-menu">
+                    <option value="en">English</option>
+                    <option value="ar">العربية</option>
+                    <option value="es">Español</option>
+                </select>
+            </div>
+        </div>
+        <div class="overlay" id="overlay"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <section class="form-section" id="mainForm">
+            <div class="form-container">
+                <!-- Applicant Information -->
+                <div class="form-group-section">
+                    <h3 class="section-title">
+                        Applicant Information
+                        <span class="required-star">*</span>
+                    </h3>
+                    <div class="form-group">
+                        <label for="email">
+                            Email Address
+                            <span class="required-star">*</span>
+                        </label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                    </div>
+                    <div class="form-group">
+                        <label for="full-name">
+                            Full Name
+                            <span class="required-star">*</span>
+                        </label>
+                        <input type="text" id="full-name" name="full-name" required placeholder="Enter your full name">
+                    </div>
+                    <div class="form-group">
+                        <label for="birth-date">
+                            Date of Birth
+                            <span class="required-star">*</span>
+                        </label>
+                        <input type="date" id="birth-date" name="birth-date" required>
+                    </div>
+                </div>
+
+                <!-- Primary Destination -->
+                <div class="form-group-section">
+                    <h3 class="section-title">Primary Destination</h3>
+                    <div class="form-group">
+                        <label for="destination">Select One</label>
+                        <select id="destination" name="destination" required>
+                            <option value="">-- Select Destination --</option>
+                            <option value="usa">United States</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="canada">Canada</option>
+                            <option value="australia">Australia</option>
+                            <option value="germany">Germany</option>
+                            <option value="france">France</option>
+                        </select>
+                    </div>
+                    <p class="form-note">The insurance program covers you internationally, outside your home country. The primary destination is for informational purposes only.</p>
+                </div>
+
+                <!-- Coverage Dates -->
+                <div class="form-group-section">
+                    <h3 class="section-title">Coverage Dates</h3>
+                    
+                    <div class="form-subgroup">
+                        <h4 class="sub-title">Coverage Start Date</h4>
+                        <div class="form-group">
+                            <input type="date" id="start-date" name="start-date" required>
+                        </div>
+                        <p class="form-note">This date cannot exceed six months from today.</p>
+                    </div>
+
+                    <div class="form-subgroup">
+                        <h4 class="sub-title">Coverage End Date</h4>
+                        <div class="form-group">
+                            <input type="date" id="end-date" name="end-date" required>
+                        </div>
+                        <p class="form-note">This date cannot exceed 12 months from the coverage start date.</p>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="dependent-coverage" name="dependent-coverage">
+                        <label for="dependent-coverage">Yes, I need dependent coverage.</label>
+                    </div>
+
+                    <!-- Dependent Type Dropdown -->
+                    <div class="form-group dependent-type-group" id="dependentTypeGroup" style="display: none;">
+                        <label for="dependent-type">Dependent Type</label>
+                        <select id="dependent-type" name="dependent-type">
+                            <option value="">-- Select Dependent Type --</option>
+                            <option value="spouse">Spouse</option>
+                            <option value="child">Child</option>
+                            <option value="children">Children</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Coverage Options -->
+                <div class="form-group-section">
+                    <h3 class="section-title">Coverage Options</h3>
+                    
+                    <div class="form-subgroup">
+                        <h4 class="sub-title">Adventure Sports</h4>
+                        <div class="form-group">
+                            <select id="adventure-sports" name="adventure-sports" required>
+                                <option value="">Select One</option>
+                                <option value="basic">Basic Adventure Coverage</option>
+                                <option value="premium">Premium Adventure Coverage</option>
+                            </select>
+                        </div>
+                        <div class="info-box">
+                            <p>Adventure sports rider cards are available for qualified participants: Some activities classified as adventure sports can be covered up to the age-determined maximum. Some activities are never covered, whether an adventure sports rider card is issued or not.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Coverage -->
+                <div class="form-group-section">
+                    <h3 class="section-title">Additional Coverage</h3>
+                    <div class="form-group">
+                        <select id="additional-coverage" name="additional-coverage" required>
+                            <option value="">Select One</option>
+                            <option value="baggage">Baggage Protection</option>
+                            <option value="legal">Legal Assistance</option>
+                            <option value="sports">School Sports</option>
+                        </select>
+                    </div>
+                    <div class="info-box">
+                        <p>This add-on provides benefits for baggage protection, legal assistance, personal liability, and school sports. You can add coverage for sports accident collisions when needed.</p>
+                    </div>
+                </div>
+
+                <!-- Visa Type and Program -->
+                <div class="form-group-section">
+                    <h3 class="section-title">Visa Type & Program</h3>
+                    
+                    <div class="form-subgroup">
+                        <h4 class="sub-title">Visa Type</h4>
+                        <div class="radio-group-container">
+                            <div class="radio-group">
+                                <input type="radio" id="visa-f" name="visa-type" value="f" checked>
+                                <label for="visa-f">F Visa</label>
+                            </div>
+                            <div class="radio-group">
+                                <input type="radio" id="visa-j" name="visa-type" value="j">
+                                <label for="visa-j">J Visa</label>
+                            </div>
+                            <div class="radio-group">
+                                <input type="radio" id="visa-optional" name="visa-type" value="optional">
+                                <label for="visa-optional">Optional</label>
+                            </div>
+                            <div class="radio-group">
+                                <input type="radio" id="visa-m" name="visa-type" value="m">
+                                <label for="visa-m">M Visa</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-subgroup">
+                        <h4 class="sub-title">Program</h4>
+                        <div class="radio-group-container">
+                            <div class="radio-group">
+                                <input type="radio" id="program-study" name="program-type" value="study-abroad" checked>
+                                <label for="program-study">Study Abroad Insurance</label>
+                            </div>
+                            <div class="radio-group">
+                                <input type="radio" id="program-dependents" name="program-type" value="dependents">
+                                <label for="program-dependents">Dependent Insurance</label>
+                            </div>
+                            <div class="radio-group">
+                                <input type="radio" id="program-highschool" name="program-type" value="high-school">
+                                <label for="program-highschool">High School Insurance</label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Get a Quote -->
+                <div class="form-group-section">
+                    <button type="submit" class="submit-btn" id="getQuoteBtn">
+                        <span class="btn-text">GET A QUOTE</span>
+                        <i class="fas fa-arrow-right btn-arrow"></i>
+                    </button>
+                    <p class="form-note">*By submitting your email, you agree to receive emails from us.</p>
+                </div>
+            </div>
+
+            <!-- Help Section -->
+            <div class="help-section">
+                <h3 class="help-title">
+                    <i class="fas fa-question-circle"></i>
+                    Need Help?
+                </h3>
+                <div class="contact-options">
+                    <div class="contact-option" onclick="window.open('tel:+19047584391')">
+                        <i class="fas fa-phone"></i>
+                        <span>Direct: +1 (904) 758-4391</span>
+                    </div>
+                    <div class="contact-option" onclick="window.location.href='mailto:info@patriotexchange.com'">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </div>
+                    <div class="contact-option" onclick="window.open('https://wa.me/966580422371')">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </div>
+                    <div class="contact-option" onclick="openChat()">
+                        <i class="fas fa-comments"></i>
+                        <span>Chat</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Checkout Page -->
+        <section class="checkout-page" id="checkoutPage" style="display: none;">
+            <div class="checkout-container">
+                <div class="checkout-header">
+                    <button class="back-btn" id="backToForm">
+                        <i class="fas fa-arrow-left"></i>
+                        Back to Form
+                    </button>
+                    <h2>Complete Your Purchase</h2>
+                    <div class="progress-bar checkout-progress">
+                        <div class="progress-fill" style="width: 100%"></div>
+                    </div>
+                </div>
+
+                <div class="checkout-content">
+                    <div class="plan-summary">
+                        <h3>Plan Summary</h3>
+                        <div class="summary-details">
+                            <div class="summary-item">
+                                <span>Plan Type:</span>
+                                <span id="summary-plan">Basic Coverage</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Destination:</span>
+                                <span id="summary-destination">United States</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Coverage Period:</span>
+                                <span id="summary-period">12 Months</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Visa Type:</span>
+                                <span id="summary-visa">F Visa</span>
+                            </div>
+                            <div class="summary-item total">
+                                <span>Total Amount:</span>
+                                <span class="price">$1,250.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="payment-section">
+                        <h3>Payment Information</h3>
+                        
+                        <!-- Saudi Banks Selection -->
+                        <div class="saudi-banks-selection">
+                            <h4>Select Saudi Bank</h4>
+                            <div class="saudi-banks">
+                                <div class="bank-card" data-bank="alahli">
+                                    <div class="bank-logo">🏦</div>
+                                    <div class="bank-name">Al Ahli Bank</div>
+                                    <div class="bank-desc">Saudi National Bank</div>
+                                </div>
+                                <div class="bank-card" data-bank="rajhi">
+                                    <div class="bank-logo">🏦</div>
+                                    <div class="bank-name">Al Rajhi Bank</div>
+                                    <div class="bank-desc">Islamic Banking</div>
+                                </div>
+                                <div class="bank-card" data-bank="inma">
+                                    <div class="bank-logo">🏦</div>
+                                    <div class="bank-name">Alinma Bank</div>
+                                    <div class="bank-desc">Digital Banking</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bank Details -->
+                        <div class="bank-details-saudi hidden" id="bankDetails">
+                            <h4>Bank Transfer Details</h4>
+                            <div class="bank-info">
+                                <div class="bank-info-item">
+                                    <span>Account Name:</span>
+                                    <span id="account-name">Patriot Exchange</span>
+                                    <button class="copy-btn" data-copy="account-name">Copy</button>
+                                </div>
+                                <div class="bank-info-item">
+                                    <span>IBAN Number:</span>
+                                    <span id="iban-number">SA03 8000 0000 6080 1016 7519</span>
+                                    <button class="copy-btn" data-copy="iban-number">Copy</button>
+                                </div>
+                                <div class="bank-info-item">
+                                    <span>Account Number:</span>
+                                    <span id="account-number">860810167519</span>
+                                    <button class="copy-btn" data-copy="account-number">Copy</button>
+                                </div>
+                                <div class="bank-info-item">
+                                    <span>Amount to Transfer:</span>
+                                    <span class="amount">$<span id="transfer-amount">0</span></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Upload Section -->
+                        <div class="upload-section hidden" id="uploadSection">
+                            <h4>Upload Transfer Proof</h4>
+                            <div class="upload-area" id="uploadArea">
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <p>Click to upload or drag & drop transfer proof</p>
+                                <span class="upload-note">Supported: JPG, PNG, PDF (Max 5MB)</span>
+                                <input type="file" id="transfer-proof" accept=".jpg,.jpeg,.png,.pdf" hidden>
+                            </div>
+                            <div class="file-preview hidden" id="filePreview"></div>
+                        </div>
+
+                        <button class="submit-btn payment-btn" id="processPayment">
+                            <span class="btn-text">COMPLETE PAYMENT - $<span id="payment-amount">0</span></span>
+                            <i class="fas fa-lock"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>For Individuals</h3>
+                    <ul>
+                        <li><a href="#">Student Health Insurance</a></li>
+                        <li><a href="#">Travel Medical Insurance</a></li>
+                        <li><a href="#">Dental & Vision</a></li>
+                        <li><a href="#">Primary Medical</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>For Partners</h3>
+                    <ul>
+                        <li><a href="#">Administrators</a></li>
+                        <li><a href="#">Brokers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Product Overview</h3>
+                    <ul>
+                        <li><a href="#">Plan Overview</a></li>
+                        <li><a href="#">Knowledge Center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">About ISI</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>About Us</h3>
+                    <ul>
+                        <li><a href="#">Meet the Team</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Patriot Exchange - All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+                              </html>
